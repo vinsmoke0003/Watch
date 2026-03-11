@@ -2,10 +2,10 @@ import { useEffect } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Hero from './components/Hero';
-import Deconstruction from './components/Deconstruction';
-import Core from './components/Core';
+import Statistics from './components/Statistics';
 import Pricing from './components/Pricing';
 import HorizontalScroll from './components/HorizontalScroll';
+import Core from './components/Core';
 import Footer from './components/Footer';
 import './index.css';
 
@@ -21,10 +21,10 @@ function App() {
   return (
     <div className="bg-stealth-black min-h-screen text-white overflow-hidden font-jetbrains relative">
       <Hero />
-      <Deconstruction />
-      <Core />
+      <Statistics />
       <Pricing />
       <HorizontalScroll />
+      <Core />
       <Footer />
     </div>
   );
