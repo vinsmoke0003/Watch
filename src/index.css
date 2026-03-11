@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Syncopate:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-stealth-black: #0A0A0A;
+  --color-ionized-cobalt: #1A2B48;
+  --color-electric-cyan: #00F2FF;
+  --color-vinsmoke-gold: #D4AF37;
+  
+  --font-jetbrains: 'JetBrains Mono', monospace;
+  --font-monument: 'Syncopate', sans-serif;
+}
+
+body {
+  background-color: var(--color-stealth-black);
+  color: white;
+  font-family: var(--font-jetbrains);
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-monument);
+  text-transform: uppercase;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-stealth-black);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-ionized-cobalt);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-electric-cyan);
+}
